@@ -107,15 +107,6 @@ a {
 }
 
 /* ===== Aviso de revisão ===== */
-#rev {
-  background: var(--pale);
-  font-size: 15px;
-  text-align: center;
-  padding: 9px 20px;
-}
-#rev p {
-  max-width: none;
-}
 
 /* ===== Cabeçalho e topo ===== */
 header {
@@ -828,9 +819,6 @@ footer .in {
   padding-left: max(clamp(20px, 4vw, 48px), env(safe-area-inset-left));
   padding-right: max(clamp(20px, 4vw, 48px), env(safe-area-inset-right));
 }
-#rev {
-  padding-top: max(9px, env(safe-area-inset-top));
-}
 header {
   padding-top: 0;
 }
@@ -1169,7 +1157,7 @@ a[href*='wa.me'] {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  height: min(700px, calc(100svh - 108px));
+  height: min(700px, calc(100svh - 66px));
   min-height: 520px;
   background: #f4e4dc;
 }
@@ -1260,7 +1248,7 @@ a[href*='wa.me'] {
 }
 @media (min-width: 1500px) {
   #hero {
-    height: min(860px, calc(100svh - 108px));
+    height: min(860px, calc(100svh - 66px));
   }
   .cena {
     right: -18%;

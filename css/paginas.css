@@ -30,15 +30,6 @@ body {
 .pular:focus {
   top: 0;
 }
-#rev {
-  background: #fbe9e2;
-  font-size: 15px;
-  text-align: center;
-  padding: 9px 20px;
-}
-#rev p {
-  margin: 0;
-}
 .topo,
 main,
 footer > div {
