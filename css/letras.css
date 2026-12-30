@@ -1,0 +1,12 @@
+/* Letras do site (licença aberta SIL) */
+@font-face {
+  font-family: Belleza;
+  src: url(../fontes/belleza.woff2) format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: Mulish;
+  font-weight: 200 1000;
+  src: url(../fontes/mulish.woff2) format('woff2');
+  font-display: swap;
+}

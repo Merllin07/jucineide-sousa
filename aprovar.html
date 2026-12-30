@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Aprovar o site | Jucineide Sousa</title>
+    <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/letras.css" />
+    <link rel="stylesheet" href="css/paginas.css" />
+    <script defer src="js/aprovar.js"></script>
+  </head>
+  <body>
+    <main>
+      <p><a href="index.html">Ver o site</a></p>
+      <h1>Aprovar o site</h1>
+      <p>Veja o site, a <a href="privacidade.html">privacidade</a> e os <a href="termos.html">termos</a>. Depois responda aqui. Pode deixar em branco o que não souber.</p>
+      <p>As respostas não ficam guardadas no site. No fim, o WhatsApp abre com tudo escrito, e você escolhe para quem enviar. Não escreva CPF aqui: combine isso em particular.</p>
+      <form id="aprova">
+        <p>
+          <label for="fone"><b>O WhatsApp (62) 8591-8716 está certo?</b></label><br />
+          <small id="d-fone">Se faltar o 9 na frente, escreva o número certo.</small><br />
+          <textarea id="fone" rows="2" aria-describedby="d-fone"></textarea>
+        </p>
+        <p>
+          <label for="end"><b>Qual é o número e o CEP do endereço?</b></label><br />
+          <small id="d-end">O site mostra: Rua Albecir A. Oliveira, Residencial Garavelo 1, Trindade, GO.</small><br />
+          <textarea id="end" rows="2" aria-describedby="d-end"></textarea>
+        </p>
+        <p>
+          <label for="hora"><b>Quais são os dias e horários de atendimento?</b></label><br />
+          <small id="d-hora">O site mostra, como exemplo: segunda a sábado, das 9h às 19h.</small><br />
+          <textarea id="hora" rows="2" aria-describedby="d-hora"></textarea>
+        </p>
+        <p>
+          <label for="pag"><b>Quais são as formas de pagamento?</b></label><br />
+          <small id="d-pag">O site mostra, como exemplo: Pix, cartão e dinheiro.</small><br />
+          <textarea id="pag" rows="2" aria-describedby="d-pag"></textarea>
+        </p>
+        <p>
+          <label for="proc"><b>A lista de procedimentos está certa?</b></label><br />
+          <small id="d-proc">Diga o que falta, o que sobra ou o que está mal explicado.</small><br />
+          <textarea id="proc" rows="2" aria-describedby="d-proc"></textarea>
+        </p>
+        <p>
+          <label for="foto"><b>Você autoriza usar a sua foto no site?</b></label><br />
+          <small id="d-foto">Diga também quem tirou a foto, se souber.</small><br />
+          <textarea id="foto" rows="2" aria-describedby="d-foto"></textarea>
+        </p>
+        <p>
+          <label for="regras"><b>Concorda com os textos pontilhados das páginas de termos e privacidade?</b></label><br />
+          <small id="d-regras">Eles falam de cancelamento, menores de idade e tempo de guarda dos dados.</small><br />
+          <textarea id="regras" rows="2" aria-describedby="d-regras"></textarea>
+        </p>
+        <p>
+          <label for="muda"><b>Quer mudar mais alguma coisa?</b></label><br />
+          <small id="d-muda">Texto, foto, cor ou outra parte.</small><br />
+          <textarea id="muda" rows="2" aria-describedby="d-muda"></textarea>
+        </p>
+        <p>
+          <label for="nota"><b>Resposta final</b></label><br />
+          <select id="nota">
+            <option>Aprovo o site com as respostas acima</option>
+            <option>Quero mudanças antes de aprovar</option>
+          </select>
+        </p>
+        <button class="btn" type="submit">Enviar resposta pelo WhatsApp</button>
+      </form>
+    </main>
+  </body>
+</html>
